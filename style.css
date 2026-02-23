@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    color: white;
+    position: relative;
+}
+
+#nav {
+    padding: 30px 70px;
+    display: flex;
+    align-items: center;
+}
+
+#nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 30px;
+    font-size: 25px;
+}
+#main>h1 {
+    font-size: 18vw;
+    font-weight: 100;
+    position: absolute;
+    top: 10%;       
+    right: 10%;     
+    line-height: 0.9;
+}
+
+#btmleft {
+    width: 300px;
+    position: absolute;
+    bottom: 10%;
+    left: 5%;
+    /* background-color: black; */
+}
+
+#btmleft h3 {
+    font-size: 30px;
+}
+
+#btmleft p {
+    margin-top: 10px;
+}
+
+#btmleft h4 {
+    font-size: 20px;
+    margin-top: 60px;
+}
+
+#bottambar {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    /* background-color: black; */
+    padding-left:  5px 100px;
+}
+
+#bottambar a {
+    color: white;
+    text-decoration: none;
+    font-size: 32px;
+}
+#bottambar h1{
+    font-size: 40px;
+    font-weight: 200;
+}
+
+#main>img {
+    position: absolute;
+    height: 250px;
+}
+
+#main #first {
+    height: 250px;
+    top: 55%;
+    left: 35%;
+}
+
+#main #second {
+    height: 300px;
+    top: 45%;
+    left: 50%;
+}
+
+#main #third {
+    height: 250px;
+    top: 50%;
+    left: 65%;
+}
